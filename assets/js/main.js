@@ -30,6 +30,7 @@ const NAV = [
       { label: "College", path: "/basic-education/college/" },
       { label: "Graduate School", path: "/basic-education/graduate-school/" },
       { label: "Online College", path: "/basic-education/elementary/" },
+      { label: "GTCC Textbooks", path: "/basic-education/high-senior/" },
     ],
   },
   {
