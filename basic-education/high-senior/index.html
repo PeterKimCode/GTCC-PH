@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>High/Senior Program | GTCC</title>
-  <meta name="description" content="High/Senior Program at General Trias College of Cavite in General Trias, Cavite, Philippines. University preparation with a focus on research, service, and global leadership." />
+  <title>GTCC Textbooks &amp; Digital Library | GTCC</title>
+  <meta name="description" content="GTCC Advanced Academic Textbook Series at General Trias College of Cavite in General Trias, Cavite, Philippines. Access all 69 official textbooks." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -13,34 +13,84 @@
 <body data-depth="2" data-current-path="/basic-education/high-senior/" class="bg-[#F8F7F3] font-['Inter',_sans-serif] text-[#1F2933] antialiased">
   <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-[#1A1F2B]">Skip to main content</a>
   <div id="site-header"></div>
+
   <main id="main-content" class="mx-auto max-w-6xl px-4 py-12">
     <nav id="breadcrumbs" class="mb-8" aria-label="Breadcrumb"></nav>
-    <section class="rounded-3xl border border-[#A51C30]/15 bg-white px-8 py-12 shadow-sm">
-      <p class="text-xs font-semibold uppercase tracking-[0.3em] text-[#A51C30]">Basic Education</p>
-      <h1 class="mt-3 font-['Source_Serif_Pro',_serif] text-4xl font-semibold tracking-tight text-[#1A1F2B] sm:text-5xl">High/Senior Program</h1>
-      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">University preparation with a focus on research, service, and global leadership.</p>
+
+    <!-- 상단 헤더 + 겉표지 -->
+    <section class="rounded-3xl border border-[#A51C30]/15 bg-white px-8 py-10 shadow-sm">
+      <div class="grid items-center gap-8 md:grid-cols-[1fr,240px]">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-[#A51C30]">GTCC Digital Library</p>
+          <h1 class="mt-3 font-['Source_Serif_Pro',_serif] text-4xl font-semibold tracking-tight text-[#1A1F2B] sm:text-5xl">
+            GTCC Advanced Academic Textbook Series
+          </h1>
+          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+            General Trias College of Cavite integrated textbook repository. Search by department or title and download official editions via QuickConnect.
+          </p>
+
+          <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200/80 bg-[#F8F7F3] px-5 py-4">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Programs</p>
+              <p class="mt-1 font-['Source_Serif_Pro',_serif] text-2xl font-semibold text-[#1A1F2B]">6개</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200/80 bg-[#F8F7F3] px-5 py-4">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Total Books</p>
+              <p class="mt-1 font-['Source_Serif_Pro',_serif] text-2xl font-semibold text-[#A51C30]">69권</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200/80 bg-[#F8F7F3] px-5 py-4">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Available Now</p>
+              <p id="available-count" class="mt-1 font-['Source_Serif_Pro',_serif] text-2xl font-semibold text-emerald-700">1권</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mx-auto w-48 sm:w-56 md:w-full">
+          <img
+            id="series-cover"
+            src="../../images/gtcc-textbook-cover.png"
+            alt="GTCC Advanced Academic Textbook Series Cover"
+            class="aspect-[3/4] w-full rounded-2xl border border-slate-200 object-cover shadow-lg"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      </div>
     </section>
-    <div class="mt-10 grid gap-10 lg:grid-cols-[280px,1fr]">
-      <aside id="sidebar" class="hidden lg:block lg:sticky lg:top-32">
+
+    <div class="mt-10 grid gap-10 lg:grid-cols-[260px,1fr]">
+      <!-- 좌측 사이드바 -->
+      <aside id="sidebar" class="hidden lg:block lg:sticky lg:top-28 self-start">
         <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+          <h2 class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-500">Departments</h2>
+          <nav aria-label="Department filter" class="mt-4">
+            <ul id="dept-sidebar-nav" class="space-y-1.5 text-sm"></ul>
+          </nav>
+        </div>
+        <div class="mt-6 rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
           <h2 class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-500">In this section</h2>
           <nav aria-label="Section navigation" class="mt-4">
             <ul id="sidebar-nav" class="space-y-2"></ul>
           </nav>
         </div>
       </aside>
-      <section class="space-y-10">
-        <article class="rounded-3xl border border-slate-200/60 bg-white p-8 shadow-sm">
-          <div class="space-y-6 text-base leading-relaxed text-slate-700">
-            <p>Senior students engage in rigorous coursework, mentorship programs, and experiential learning. Personalized counseling guides students through university applications and career planning.</p>
-            <h2 class="font-['Source_Serif_Pro',_serif] text-2xl font-semibold text-[#1A1F2B]">Opportunities</h2>
-            <ul class="list-disc space-y-2 pl-6 text-slate-700">
-              <li>Capstone research and exhibition.</li>
-              <li>Internships with community partners.</li>
-              <li>Advanced placement and dual-credit courses.</li>
-            </ul>
+
+      <!-- 메인 도서관 목록 -->
+      <section class="space-y-6">
+        <div class="rounded-3xl border border-slate-200/60 bg-white p-6 shadow-sm">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <input
+              id="book-search"
+              type="search"
+              placeholder="Search textbook title, volume, or department..."
+              class="w-full rounded-xl border border-slate-300 bg-[#F8F7F3] px-4 py-2.5 text-sm text-[#1F2933] placeholder-slate-400 focus:border-[#A51C30] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#A51C30]/20"
+            />
+            <span id="book-count" class="whitespace-nowrap text-sm font-medium text-slate-500">69 textbooks</span>
           </div>
-        </article>
+          <div id="dept-pills" class="mt-4 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div id="library-sections" class="space-y-8"></div>
+
         <aside id="sidebar-mobile" class="mt-8 hidden border-t border-slate-200/80 pt-8 lg:hidden">
           <h2 class="text-xs font-semibold uppercase tracking-[0.25em] text-slate-500">In this section</h2>
           <nav aria-label="Section navigation" class="mt-4">
@@ -49,10 +99,238 @@
         </aside>
       </section>
     </div>
+
     <section id="global-cta" class="mt-16"></section>
   </main>
+
   <div id="site-footer"></div>
   <script src="../../assets/js/main.js" defer></script>
+
+  <script>
+    /**
+     * [관리 영역] 새 링크가 생기면 아래 각 교재의 link: "" 안에 주소만 붙여넣으세요.
+     * - link가 있으면 자동으로 [Download] 버튼이 활성화됩니다.
+     * - link가 비어 있으면 [Coming Soon]으로 표시됩니다.
+     */
+    const COVER_IMAGE_URL = "../../images/gtcc-textbook-cover.png";
+
+    const DEPARTMENTS = [
+      {
+        id: "general-education",
+        name: "General Education",
+        korean: "대학 공통 교재",
+        books: [
+          { vol: "01", title: "English", link: "http://yfloavmotj9hz8g2ivvxyqpfin2ciap.quickconnect.to/sharing/MgdZmpL8f" },
+          { vol: "02", title: "Filipino", link: "" },
+          { vol: "03", title: "Computer Studies", link: "" },
+          { vol: "04", title: "Mathematics", link: "" },
+          { vol: "05", title: "Physical Science", link: "" },
+          { vol: "06", title: "Physical Education", link: "" },
+          { vol: "07", title: "National Service Training", link: "" },
+          { vol: "08", title: "Philippine Government History and Rizal", link: "" },
+          { vol: "09", title: "Philippine Literature Arts and Society", link: "" },
+          { vol: "10", title: "Economics with Taxation", link: "" },
+          { vol: "11", title: "Philosophy and General Psychology", link: "" },
+          { vol: "12", title: "Assessment of Learning", link: "" }
+        ]
+      },
+      {
+        id: "theology",
+        name: "Theology",
+        korean: "신학과",
+        books: [
+          { vol: "13", title: "Theology and Christian Beliefs", link: "" },
+          { vol: "14", title: "Teachings of Jesus and the Gospels", link: "" },
+          { vol: "15", title: "Daniel and Revelation", link: "" },
+          { vol: "16", title: "Old Testament Prophets", link: "" },
+          { vol: "17", title: "Theology and Christian Ministry", link: "" }
+        ]
+      },
+      {
+        id: "entrepreneurship",
+        name: "Entrepreneurship and Business Management",
+        korean: "창업경영학과",
+        books: [
+          { vol: "01", title: "Business Management", link: "" },
+          { vol: "02", title: "Accounting", link: "" },
+          { vol: "03", title: "Marketing", link: "" },
+          { vol: "04", title: "Business Finance and Investment Mathematics", link: "" },
+          { vol: "05", title: "Entrepreneurship", link: "" },
+          { vol: "06", title: "Business Opportunities", link: "" },
+          { vol: "07", title: "Production Management and Operations Research", link: "" },
+          { vol: "08", title: "Business Law and Ethics", link: "" },
+          { vol: "09", title: "Franchising Family Business and Retail Management", link: "" },
+          { vol: "10", title: "Business Planning and Implementation", link: "" }
+        ]
+      },
+      {
+        id: "christian-education",
+        name: "Christian Education",
+        korean: "기독교교육학과",
+        books: [
+          { vol: "01", title: "Foundations of Christian Education", link: "" },
+          { vol: "02", title: "Educational Psychology and Human Development", link: "" },
+          { vol: "03", title: "Teaching Methods and Curriculum Development", link: "" },
+          { vol: "04", title: "Educational Assessment and Evaluation", link: "" },
+          { vol: "05", title: "Educational Technology", link: "" },
+          { vol: "06", title: "Developmental Reading and Literacy Education", link: "" },
+          { vol: "07", title: "Values Education and Christian Ethics", link: "" },
+          { vol: "08", title: "Church History and Biblical Survey", link: "" },
+          { vol: "09", title: "Church Music and Worship Education", link: "" },
+          { vol: "10", title: "Educational Administration and Leadership", link: "" },
+          { vol: "11", title: "Intercultural Education and Ministry", link: "" },
+          { vol: "12", title: "Field Study and Practice Teaching", link: "" }
+        ]
+      },
+      {
+        id: "english",
+        name: "English",
+        korean: "영어학과",
+        books: [
+          { vol: "01", title: "Linguistics and Applied Linguistics", link: "" },
+          { vol: "02", title: "English Grammar and Language Structure", link: "" },
+          { vol: "03", title: "Speech Argumentation and Stage Arts", link: "" },
+          { vol: "04", title: "Sociolinguistics and Intercultural Communication", link: "" },
+          { vol: "05", title: "Philippine Literary History Mythology and Folklore", link: "" },
+          { vol: "06", title: "World Literature", link: "" },
+          { vol: "07", title: "Literary Theory and Criticism", link: "" },
+          { vol: "08", title: "Translation and Text Editing", link: "" },
+          { vol: "09", title: "Journalism and Creative Writing", link: "" },
+          { vol: "10", title: "English Teaching and TESOL", link: "" },
+          { vol: "11", title: "English Registers and Professional Communication", link: "" },
+          { vol: "12", title: "Advanced Filipino and Language Structure", link: "" },
+          { vol: "13", title: "Foreign Language Studies", link: "" },
+          { vol: "14", title: "Biological Science", link: "" },
+          { vol: "15", title: "English Language Field Practicum", link: "" }
+        ]
+      },
+      {
+        id: "physical-education",
+        name: "Physical Education",
+        korean: "체육학과",
+        books: [
+          { vol: "01", title: "Sports and Wellness", link: "" },
+          { vol: "02", title: "Human Anatomy Exercise Physiology and Biomechanics", link: "" },
+          { vol: "03", title: "Philippine and International Folk Dance", link: "" },
+          { vol: "04", title: "Individual and Dual Sports and Traditional Games", link: "" },
+          { vol: "05", title: "Gymnastics and Combative Sports", link: "" },
+          { vol: "06", title: "Team Sports", link: "" },
+          { vol: "07", title: "Sports Management and Physical Education Administration", link: "" },
+          { vol: "08", title: "Research Methods in Physical Education and Sports", link: "" },
+          { vol: "09", title: "Teaching Methods and Practicum", link: "" },
+          { vol: "10", title: "Measurement and Evaluation in Physical Education", link: "" },
+          { vol: "11", title: "School Health and Health Education", link: "" },
+          { vol: "12", title: "Aquatics and Water Safety", link: "" },
+          { vol: "13", title: "Adapted and Inclusive Physical Education", link: "" },
+          { vol: "14", title: "Sports Safety and Emergency Response Management", link: "" },
+          { vol: "15", title: "Environmental Science", link: "" }
+        ]
+      }
+    ];
+
+    let selectedDept = "all";
+    let queryText = "";
+
+    function updateAvailableCount() {
+      const ready = DEPARTMENTS.reduce((sum, d) => sum + d.books.filter((b) => Boolean(b.link && b.link.trim())).length, 0);
+      document.getElementById("available-count").textContent = `${ready}권`;
+    }
+
+    function renderDeptNav() {
+      const total = DEPARTMENTS.reduce((sum, d) => sum + d.books.length, 0);
+      const items = [
+        { id: "all", label: "All Departments", count: total },
+        ...DEPARTMENTS.map((d) => ({ id: d.id, label: d.name, count: d.books.length }))
+      ];
+
+      document.getElementById("dept-pills").innerHTML = items.map((item) => {
+        const active = selectedDept === item.id;
+        return `<button type="button" data-dept-btn="${item.id}" class="rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${active ? "bg-[#A51C30] text-white" : "border border-slate-200 bg-white text-slate-700 hover:border-[#A51C30]/40 hover:text-[#A51C30]"}">${item.label} (${item.count})</button>`;
+      }).join("");
+
+      document.getElementById("dept-sidebar-nav").innerHTML = items.map((item) => {
+        const active = selectedDept === item.id;
+        return `<li><button type="button" data-dept-btn="${item.id}" class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left transition ${active ? "bg-[#A51C30]/10 font-semibold text-[#A51C30]" : "text-slate-600 hover:bg-slate-100 hover:text-[#1A1F2B]"}"><span class="truncate pr-2">${item.label}</span><span class="text-xs opacity-75">${item.count}</span></button></li>`;
+      }).join("");
+
+      document.querySelectorAll("[data-dept-btn]").forEach((el) => {
+        el.addEventListener("click", () => {
+          selectedDept = el.getAttribute("data-dept-btn");
+          renderDeptNav();
+          renderBooks();
+        });
+      });
+    }
+
+    function renderBooks() {
+      const q = queryText.trim().toLowerCase();
+      let shown = 0;
+
+      const html = DEPARTMENTS
+        .filter((d) => selectedDept === "all" || d.id === selectedDept)
+        .map((dept) => {
+          const books = dept.books.filter((b) =>
+            !q ||
+            b.title.toLowerCase().includes(q) ||
+            b.vol.toLowerCase().includes(q) ||
+            dept.name.toLowerCase().includes(q) ||
+            dept.korean.includes(q)
+          );
+          if (!books.length) return "";
+          shown += books.length;
+
+          const cards = books.map((b) => {
+            const hasLink = Boolean(b.link && b.link.trim());
+            const actionHtml = hasLink
+              ? `<a href="${b.link.trim()}" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center rounded-xl bg-[#A51C30] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#8F1727]">Download</a>`
+              : `<span class="inline-flex w-full items-center justify-center rounded-xl border border-slate-200 bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-400">Coming Soon</span>`;
+
+            return `
+              <div class="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-[#F8F7F3]/50 p-4 transition hover:bg-white hover:shadow-sm">
+                <div class="flex items-start gap-3">
+                  <img
+                    src="${b.cover || COVER_IMAGE_URL}"
+                    alt="${b.title}"
+                    class="h-24 w-16 shrink-0 rounded-lg border border-slate-200 object-cover shadow-sm"
+                    onerror="this.style.visibility='hidden'"
+                  />
+                  <div class="min-w-0 flex-1">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-[#A51C30]">Vol. ${b.vol}</span>
+                    <h3 class="mt-1 line-clamp-2 font-['Source_Serif_Pro',_serif] text-base font-semibold leading-snug text-[#1A1F2B]">${b.title}</h3>
+                  </div>
+                </div>
+                <div class="mt-4">${actionHtml}</div>
+              </div>
+            `;
+          }).join("");
+
+          return `
+            <article class="overflow-hidden rounded-3xl border border-slate-200/60 bg-white shadow-sm">
+              <div class="flex items-center justify-between border-b border-slate-100 bg-[#F9FAFB] px-6 py-5">
+                <div>
+                  <h2 class="font-['Source_Serif_Pro',_serif] text-2xl font-semibold text-[#1A1F2B]">${dept.name}</h2>
+                  <p class="mt-0.5 text-xs font-medium text-slate-500">${dept.korean}</p>
+                </div>
+                <span class="rounded-full bg-[#A51C30]/10 px-3 py-1 text-xs font-semibold text-[#A51C30]">${books.length}권</span>
+              </div>
+              <div class="grid gap-4 p-6 sm:grid-cols-2 xl:grid-cols-3">${cards}</div>
+            </article>
+          `;
+        })
+        .join("");
+
+      document.getElementById("book-count").textContent = `${shown} textbooks`;
+      document.getElementById("library-sections").innerHTML = html || `<div class="rounded-3xl border border-slate-200/60 bg-white p-12 text-center text-slate-600 shadow-sm">No matching textbooks found.</div>`;
+    }
+
+    document.getElementById("book-search").addEventListener("input", (e) => {
+      queryText = e.target.value;
+      renderBooks();
+    });
+
+    updateAvailableCount();
+    renderDeptNav();
+    renderBooks();
+  </script>
 </body>
-</html>
 </html>
